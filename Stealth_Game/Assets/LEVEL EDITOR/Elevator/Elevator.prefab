@@ -315,23 +315,23 @@ MonoBehaviour:
   teleportDown: {fileID: 0}
   upKey: 273
   downKey: 274
-  isUpAllow: 0
-  isDownAllow: 0
-  keyNameUp1: 
+  isUpAllow: 1
+  isDownAllow: 1
+  keyNameUp1: BlueKey
   keyNameUp2: 
   keyNameDown1: 
   keyNameDown2: 
   isUpUnlocked: 0
   isDownUnlocked: 0
-  upIndicator: {fileID: 7870451813465528498}
-  downIndicator: {fileID: 4018701715468082877}
-  indicatorLight: {fileID: 3459727542874053633}
-  blinkDuration: 0.3
   upLock1: {fileID: 0}
   upLock2: {fileID: 0}
   downLock1: {fileID: 0}
   downLock2: {fileID: 0}
+  lightBlinkDuration: 0.3
   teleportTimeDelay: 1
+  upIndicator: {fileID: 7870451813465528498}
+  downIndicator: {fileID: 4018701715468082877}
+  indicatorLight: {fileID: 3459727542874053633}
 --- !u!61 &2090057761553796574
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -491,7 +491,7 @@ Transform:
   m_GameObject: {fileID: 5770284823782165865}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.82, y: 4.05, z: 0}
+  m_LocalPosition: {x: 0, y: 4.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

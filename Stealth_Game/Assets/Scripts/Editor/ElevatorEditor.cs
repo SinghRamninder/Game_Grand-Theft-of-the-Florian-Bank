@@ -57,9 +57,9 @@ public class ElevatorEditor : Editor
     private void LoadKeyNames()
     {
         List<string> keys = new List<string> { "None" };
-        if (AssetDatabase.IsValidFolder("Assets/Prefabs/Keys"))
+        if (AssetDatabase.IsValidFolder("Assets/LEVEL EDITOR/Keys"))
         {
-            string[] guids = AssetDatabase.FindAssets("t:GameObject", new[] { "Assets/Prefabs/Keys" });
+            string[] guids = AssetDatabase.FindAssets("t:GameObject", new[] { "Assets/LEVEL EDITOR/Keys" });
             foreach (string guid in guids)
             {
                 string path = AssetDatabase.GUIDToAssetPath(guid);
